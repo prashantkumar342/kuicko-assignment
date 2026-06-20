@@ -14,8 +14,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment
-.env
-.env.*
 !.env.example
 
 # OS
@@ -23,7 +21,6 @@ pnpm-debug.log*
 Thumbs.db
 
 # IDE
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -72,3 +69,4 @@ junit.xml
 
 # Generated files
 *.tgz
+config.bat
