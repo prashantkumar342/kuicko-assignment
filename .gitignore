@@ -1,3 +1,6 @@
+.env
+.env.*
+.vscode/
 # Dependencies
 node_modules/
 
@@ -69,4 +72,3 @@ junit.xml
 
 # Generated files
 *.tgz
-config.bat
